@@ -44,7 +44,7 @@ Thumbs.db
 *.sqlite
 *.db
 
-# Data files (uncomment if you don't want to track large data files)
-# *.csv
-# *.h5
-# *.h5ad
+# Data files (large files excluded)
+*.h5
+*.h5ad
+*.h5seurat
